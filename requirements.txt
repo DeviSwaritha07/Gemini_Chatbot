@@ -1,3 +1,4 @@
-"flask
+flask
 google-genai
-python-dotenv"
+python-dotenv
+gunicorn
